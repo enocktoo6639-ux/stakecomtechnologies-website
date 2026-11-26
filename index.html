@@ -5,7 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#111418">
-<meta name="description" content="STAKECOM TECHNOLOGIES — software development, mobile applications, website development, systems integration and IT consulting.">
+<meta name="description" content="STAKECOM TECHNOLOGIES — mobile application development, custom software development, website development, systems integration and IT consulting.">
+<link rel="canonical" href="https://stakecomtechnologies.online/">
 <title>STAKECOM TECHNOLOGIES | Digital & Technology Solutions</title>
 
 <style>
@@ -42,6 +43,10 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+}
+
+button {
+    font: inherit;
 }
 
 .container {
@@ -114,15 +119,6 @@ nav a {
 
 nav a:hover {
     color: var(--copper);
-}
-
-.notice {
-    padding: 12px 20px;
-    background: #242b31;
-    border-bottom: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 13px;
-    text-align: center;
 }
 
 .button {
@@ -306,6 +302,10 @@ section {
     max-width: 740px;
 }
 
+.section-description + .section-description {
+    margin-top: 20px;
+}
+
 .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -354,6 +354,14 @@ section {
 
 .info-row strong {
     font-size: 15px;
+}
+
+.info-row a {
+    color: var(--gold);
+}
+
+.info-row a:hover {
+    text-decoration: underline;
 }
 
 .services {
@@ -566,6 +574,16 @@ section {
     margin-bottom: 23px;
 }
 
+.contact-email:hover {
+    text-decoration: underline;
+}
+
+.contact-actions {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 23px;
+}
+
 .contact-note {
     font-size: 13px;
     color: var(--muted);
@@ -579,7 +597,7 @@ footer {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.8fr 1fr 1.2fr;
+    grid-template-columns: 1.8fr 1fr 1.3fr;
     gap: 45px;
     padding-bottom: 40px;
 }
@@ -744,6 +762,11 @@ button:focus-visible {
     .brand-sub {
         letter-spacing: 2px;
     }
+
+    .contact-actions .button {
+        width: 100%;
+        text-align: center;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -797,11 +820,6 @@ button:focus-visible {
     </div>
 </header>
 
-<div class="notice">
-    Website under preparation — company information and
-    business contact arrangements are subject to confirmation.
-</div>
-
 <main>
 
 <section class="hero" id="home">
@@ -822,10 +840,10 @@ button:focus-visible {
             </h1>
 
             <p>
-                STAKECOM TECHNOLOGIES focuses on software,
-                mobile applications, web development,
-                connected information systems and practical
-                technology solutions.
+                STAKECOM TECHNOLOGIES focuses on mobile
+                applications, custom software development,
+                website development, systems integration,
+                and IT consulting and support.
             </p>
 
             <div class="actions">
@@ -834,8 +852,8 @@ button:focus-visible {
                     Explore Our Services &rarr;
                 </a>
 
-                <a class="button button-outline" href="#about">
-                    Discover STAKECOM
+                <a class="button button-outline" href="#contact">
+                    Get in Touch
                 </a>
 
             </div>
@@ -851,30 +869,23 @@ button:focus-visible {
 
                     <linearGradient id="metal"
                         x1="0" y1="0" x2="1" y2="1">
-
                         <stop offset="0" stop-color="#59646d"/>
                         <stop offset="1" stop-color="#191e23"/>
-
                     </linearGradient>
 
                     <linearGradient id="copper"
                         x1="0" y1="0" x2="1" y2="1">
-
                         <stop offset="0" stop-color="#e89a62"/>
                         <stop offset="1" stop-color="#f7cba1"/>
-
                     </linearGradient>
 
                     <radialGradient id="glow">
-
                         <stop offset="0"
                               stop-color="#e89a62"
                               stop-opacity=".19"/>
-
                         <stop offset="1"
                               stop-color="#e89a62"
                               stop-opacity="0"/>
-
                     </radialGradient>
 
                 </defs>
@@ -1050,26 +1061,24 @@ button:focus-visible {
             </h2>
 
             <p class="section-description">
-                STAKECOM TECHNOLOGIES is being presented as
-                a technology-focused organization with
-                interests in software development, digital
-                applications and information technology services.
+                STAKECOM TECHNOLOGIES focuses on software
+                development, digital applications and
+                information technology solutions.
             </p>
 
-            <br>
-
             <p class="section-description">
-                Our proposed approach emphasizes practical
-                digital solutions, thoughtful software design,
-                usability and connected information systems.
+                Our technology service areas encompass
+                mobile application development, custom
+                software development, website development,
+                systems integration and IT consulting
+                and support.
             </p>
 
-            <br>
-
             <p class="section-description">
-                The service descriptions on this website
-                are subject to confirmation by the organization
-                before its official launch.
+                Our guiding objectives emphasize practical
+                technology, thoughtful software design,
+                accessibility, responsible data handling
+                and reliable functionality.
             </p>
 
         </div>
@@ -1091,13 +1100,21 @@ button:focus-visible {
             </div>
 
             <div class="info-row">
-                <span>Corporate website domain</span>
-                <strong>stakecomtechnologies.online</strong>
+                <span>Corporate website</span>
+                <strong>
+                    <a href="https://stakecomtechnologies.online/">
+                        stakecomtechnologies.online
+                    </a>
+                </strong>
             </div>
 
             <div class="info-row">
-                <span>Proposed business email</span>
-                <strong>contact@stakecomtechnologies.online</strong>
+                <span>Business email</span>
+                <strong>
+                    <a href="mailto:contact@stakecomtechnologies.online">
+                        contact@stakecomtechnologies.online
+                    </a>
+                </strong>
             </div>
 
         </div>
@@ -1126,9 +1143,11 @@ button:focus-visible {
             </div>
 
             <p class="section-description">
-                Five proposed technology service areas,
+                Explore our technology focus areas,
                 covering mobile software, digital experiences,
                 connected systems and technical support.
+                Contact us to discuss your specific requirements
+                and service availability.
             </p>
 
         </div>
@@ -1270,7 +1289,7 @@ button:focus-visible {
         </h2>
 
         <p class="section-description">
-            A proposed development approach centered on
+            Our guiding development approach emphasizes
             understanding requirements, thoughtful design,
             implementation and continuous improvement.
         </p>
@@ -1410,9 +1429,10 @@ button:focus-visible {
             </h2>
 
             <p class="section-description">
-                Business contact arrangements are being
-                prepared for software development enquiries,
-                technology discussions and support requests.
+                Contact STAKECOM TECHNOLOGIES for enquiries
+                about mobile applications, software projects,
+                website development, connected information
+                systems and IT consulting requirements.
             </p>
 
             <div class="actions">
@@ -1433,17 +1453,37 @@ button:focus-visible {
             <h3>STAKECOM TECHNOLOGIES</h3>
 
             <div class="contact-label">
-                Proposed business email
+                Business enquiries and technical support
             </div>
 
-            <span class="contact-email">
+            <a class="contact-email"
+               href="mailto:contact@stakecomtechnologies.online">
                 contact@stakecomtechnologies.online
-            </span>
+            </a>
+
+            <div class="contact-actions">
+
+                <a class="button"
+                   href="mailto:contact@stakecomtechnologies.online?subject=Business%20Enquiry">
+                    Send a Business Enquiry &rarr;
+                </a>
+
+                <a class="button button-outline"
+                   href="mailto:contact@stakecomtechnologies.online?subject=Technical%20Support">
+                    Contact Technical Support
+                </a>
+
+                <a class="button button-outline"
+                   href="mailto:contact@stakecomtechnologies.online?subject=Privacy%20Enquiry">
+                    Privacy Enquiries
+                </a>
+
+            </div>
 
             <p class="contact-note">
-                Business email activation and functionality
-                testing are pending confirmation.
-                Contact arrangements will be updated when verified.
+                Please include a brief description of your
+                enquiry when contacting us. Avoid sending
+                passwords or sensitive credentials by email.
             </p>
 
         </div>
@@ -1499,7 +1539,7 @@ button:focus-visible {
 
             <div>
 
-                <h4>Information</h4>
+                <h4>Information &amp; Support</h4>
 
                 <div class="footer-links">
 
@@ -1509,6 +1549,18 @@ button:focus-visible {
 
                     <a href="#contact">
                         Contact Information
+                    </a>
+
+                    <a href="mailto:contact@stakecomtechnologies.online?subject=Business%20Enquiry">
+                        Business Enquiries
+                    </a>
+
+                    <a href="mailto:contact@stakecomtechnologies.online?subject=Technical%20Support">
+                        Technical Support
+                    </a>
+
+                    <a href="mailto:contact@stakecomtechnologies.online">
+                        contact@stakecomtechnologies.online
                     </a>
 
                 </div>
