@@ -1,0 +1,1576 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111418">
+<meta name="description" content="STAKECOM TECHNOLOGIES — software development, mobile applications, website development, systems integration and IT consulting.">
+<title>STAKECOM TECHNOLOGIES | Digital & Technology Solutions</title>
+
+<style>
+:root {
+    --background: #111418;
+    --surface: #191e23;
+    --raised: #242b31;
+    --titanium: #30383e;
+    --copper: #e89a62;
+    --gold: #f7cba1;
+    --white: #f7f3ed;
+    --muted: #a7b1ba;
+    --border: rgba(167,177,186,.18);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: "Segoe UI", Inter, Arial, sans-serif;
+    line-height: 1.75;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1240px,90%);
+    margin: auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(17,20,24,.96);
+    backdrop-filter: blur(22px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 86px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo {
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: linear-gradient(145deg,#b96c3c,#f7cba1);
+    color: #171b20;
+    font-size: 31px;
+    font-weight: 900;
+    box-shadow: 0 8px 30px rgba(232,154,98,.16);
+}
+
+.brand-name {
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+.brand-sub {
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 3.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color .25s;
+}
+
+nav a:hover {
+    color: var(--copper);
+}
+
+.notice {
+    padding: 12px 20px;
+    background: #242b31;
+    border-bottom: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 26px;
+    border-radius: 9px;
+    background: linear-gradient(120deg,var(--copper),var(--gold));
+    color: #171b20;
+    font-size: 14px;
+    font-weight: 800;
+    transition: transform .25s,box-shadow .25s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(232,154,98,.2);
+}
+
+.button-outline {
+    background: transparent;
+    border: 1px solid rgba(232,154,98,.35);
+    color: var(--white);
+}
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 670px;
+    display: flex;
+    align-items: center;
+    padding: 100px 0;
+    background:
+        radial-gradient(ellipse at 80% 40%,#3e3129,transparent 45%),
+        radial-gradient(ellipse at 5% 100%,#28343b,transparent 45%),
+        #171b20;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+    background-size: 55px 55px;
+}
+
+.hero-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--copper);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 2px;
+    flex-shrink: 0;
+    background: var(--copper);
+}
+
+h1 {
+    font-size: clamp(44px,6vw,82px);
+    line-height: 1.06;
+    letter-spacing: -3px;
+    margin-bottom: 27px;
+    font-weight: 800;
+}
+
+.gradient-text {
+    background: linear-gradient(110deg,#e89a62,#f7cba1);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    max-width: 610px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.hero-art {
+    min-width: 0;
+    display: grid;
+    place-items: center;
+}
+
+.hero-art svg {
+    width: 100%;
+    max-width: 530px;
+    height: auto;
+    overflow: visible;
+}
+
+.rotation {
+    transform-origin: 250px 250px;
+    animation: rotate 50s linear infinite;
+}
+
+.floating {
+    animation: float 7s ease-in-out infinite;
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.capabilities {
+    background: #191e23;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.capability-grid {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+
+.capability {
+    text-align: center;
+    padding: 24px 12px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.3px;
+    font-weight: 700;
+    border-right: 1px solid var(--border);
+}
+
+.capability:last-child {
+    border-right: none;
+}
+
+section {
+    padding: 95px 0;
+    scroll-margin-top: 90px;
+}
+
+.section-title {
+    font-size: clamp(32px,4vw,52px);
+    line-height: 1.17;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 22px;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 740px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.company-panel {
+    position: relative;
+    overflow: hidden;
+    padding: 38px;
+    border: 1px solid var(--border);
+    border-radius: 19px;
+    background: linear-gradient(145deg,#30383e,#191e23);
+}
+
+.company-panel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 35px;
+    right: 35px;
+    height: 1px;
+    background: linear-gradient(90deg,transparent,var(--copper),transparent);
+}
+
+.company-panel h3 {
+    font-size: 27px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 18px 0;
+    border-top: 1px solid var(--border);
+    overflow-wrap: anywhere;
+}
+
+.info-row span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.info-row strong {
+    font-size: 15px;
+}
+
+.services {
+    background:
+        radial-gradient(ellipse at 100% 0%,#352a23,transparent 45%),
+        #171b20;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.services-header {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: end;
+    gap: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(6,minmax(0,1fr));
+    gap: 24px;
+    margin-top: 45px;
+}
+
+.service-card {
+    grid-column: span 2;
+    position: relative;
+    overflow: hidden;
+    min-height: 280px;
+    padding: 33px;
+    background: linear-gradient(145deg,#2a3137,#191e23);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    transition: transform .3s,border-color .3s;
+}
+
+.service-card:nth-child(4),
+.service-card:nth-child(5) {
+    grid-column: span 3;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--copper);
+}
+
+.service-card::after {
+    content: "";
+    position: absolute;
+    top: -75px;
+    right: -75px;
+    width: 185px;
+    height: 185px;
+    border-radius: 50%;
+    border: 1px solid rgba(232,154,98,.12);
+    box-shadow:
+        0 0 0 20px rgba(232,154,98,.025),
+        0 0 0 40px rgba(232,154,98,.02);
+    pointer-events: none;
+}
+
+.service-number {
+    position: absolute;
+    top: 27px;
+    right: 27px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    color: var(--copper);
+    border: 1px solid rgba(232,154,98,.2);
+    background: rgba(232,154,98,.08);
+    margin-bottom: 25px;
+}
+
+.service-icon svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.65;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.service-card h3 {
+    font-size: 22px;
+    line-height: 1.35;
+    margin-bottom: 13px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.approach-card {
+    padding: 27px 23px;
+    border-top: 2px solid var(--copper);
+    border-radius: 0 0 12px 12px;
+    background: var(--surface);
+}
+
+.approach-number {
+    font-size: 36px;
+    font-weight: 300;
+    color: var(--copper);
+    margin-bottom: 18px;
+}
+
+.approach-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.approach-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.principles {
+    background: #191e23;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.principle {
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: #242b31;
+}
+
+.principle-symbol {
+    color: var(--gold);
+    font-size: 27px;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.principle h3 {
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
+.principle p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact {
+    background:
+        radial-gradient(ellipse at 80% 30%,#3e3027,transparent 60%),
+        #171b20;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.contact-card {
+    padding: 36px;
+    border-radius: 18px;
+    border: 1px solid rgba(232,154,98,.23);
+    background: rgba(25,30,35,.85);
+}
+
+.contact-card h3 {
+    font-size: 24px;
+    line-height: 1.35;
+    margin-bottom: 23px;
+}
+
+.contact-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 7px;
+}
+
+.contact-email {
+    display: block;
+    color: var(--gold);
+    font-size: 17px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+    margin-bottom: 23px;
+}
+
+.contact-note {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+footer {
+    background: #0d1013;
+    border-top: 1px solid var(--border);
+    padding: 55px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr 1.2fr;
+    gap: 45px;
+    padding-bottom: 40px;
+}
+
+footer h4 {
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+footer p,
+footer a {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-wrap: anywhere;
+}
+
+footer a:hover {
+    color: var(--copper);
+}
+
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.menu-toggle {
+    display: none;
+    padding: 8px 13px;
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 5px;
+}
+
+@media (max-width: 960px) {
+
+    .hero-grid,
+    .about-grid,
+    .contact-grid,
+    .services-header {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 75px 0 45px;
+    }
+
+    .hero-art svg {
+        max-width: 390px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .service-card,
+    .service-card:nth-child(4),
+    .service-card:nth-child(5) {
+        grid-column: auto;
+    }
+
+    .approach-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .principles-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 86px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    section {
+        padding: 70px 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .services-grid,
+    .approach-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .capability-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .capability {
+        font-size: 10px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .capability:nth-child(even) {
+        border-right: none;
+    }
+
+    .capability:last-child {
+        grid-column: span 2;
+    }
+
+    .service-card,
+    .company-panel,
+    .contact-card {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: clamp(36px,10vw,52px);
+        letter-spacing: -1.5px;
+    }
+
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .brand-sub {
+        letter-spacing: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,*::before,*::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a class="brand" href="#home"
+           aria-label="STAKECOM TECHNOLOGIES homepage">
+
+            <div class="logo" aria-hidden="true">S</div>
+
+            <div>
+                <div class="brand-name">STAKECOM</div>
+                <div class="brand-sub">TECHNOLOGIES</div>
+            </div>
+
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-controls="navigation"
+                aria-expanded="false"
+                onclick="toggleMenu()">&#9776;</button>
+
+        <nav id="navigation" aria-label="Main navigation">
+
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#approach">Our Approach</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </div>
+</header>
+
+<div class="notice">
+    Website under preparation — company information and
+    business contact arrangements are subject to confirmation.
+</div>
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <div>
+
+            <div class="eyebrow">
+                Engineering digital possibilities
+            </div>
+
+            <h1>
+                Technology.
+                <span class="gradient-text">
+                    Built for tomorrow.
+                </span>
+            </h1>
+
+            <p>
+                STAKECOM TECHNOLOGIES focuses on software,
+                mobile applications, web development,
+                connected information systems and practical
+                technology solutions.
+            </p>
+
+            <div class="actions">
+
+                <a class="button" href="#services">
+                    Explore Our Services &rarr;
+                </a>
+
+                <a class="button button-outline" href="#about">
+                    Discover STAKECOM
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+
+            <svg viewBox="0 0 500 500"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+
+                    <linearGradient id="metal"
+                        x1="0" y1="0" x2="1" y2="1">
+
+                        <stop offset="0" stop-color="#59646d"/>
+                        <stop offset="1" stop-color="#191e23"/>
+
+                    </linearGradient>
+
+                    <linearGradient id="copper"
+                        x1="0" y1="0" x2="1" y2="1">
+
+                        <stop offset="0" stop-color="#e89a62"/>
+                        <stop offset="1" stop-color="#f7cba1"/>
+
+                    </linearGradient>
+
+                    <radialGradient id="glow">
+
+                        <stop offset="0"
+                              stop-color="#e89a62"
+                              stop-opacity=".19"/>
+
+                        <stop offset="1"
+                              stop-color="#e89a62"
+                              stop-opacity="0"/>
+
+                    </radialGradient>
+
+                </defs>
+
+                <circle cx="250" cy="250" r="245"
+                        fill="url(#glow)"/>
+
+                <g fill="none">
+
+                    <circle cx="250" cy="250" r="220"
+                            stroke="#a7b1ba" opacity=".17"/>
+
+                    <circle cx="250" cy="250" r="175"
+                            stroke="#e89a62" opacity=".24"/>
+
+                    <circle cx="250" cy="250" r="140"
+                            stroke="#e89a62" opacity=".13"/>
+
+                </g>
+
+                <g class="rotation">
+
+                    <circle cx="250" cy="250" r="195"
+                            fill="none"
+                            stroke="#e89a62"
+                            stroke-dasharray="4 11"
+                            opacity=".5"/>
+
+                    <circle cx="250" cy="55" r="5"
+                            fill="#f7cba1"/>
+
+                    <circle cx="445" cy="250" r="4"
+                            fill="#a7b1ba"/>
+
+                    <circle cx="55" cy="250" r="5"
+                            fill="#e89a62"/>
+
+                </g>
+
+                <g stroke="#a7b1ba" opacity=".3"
+                   stroke-width="1.2" fill="none">
+
+                    <path d="M250 110V40"/>
+                    <path d="M350 190L425 135"/>
+                    <path d="M350 310L425 365"/>
+                    <path d="M150 310L75 365"/>
+                    <path d="M150 190L75 135"/>
+
+                </g>
+
+                <g class="floating">
+
+                    <path
+                        d="M250 105L378 178V322L250 395L122 322V178Z"
+                        fill="url(#metal)"
+                        stroke="#e89a62"
+                        stroke-opacity=".7"
+                        stroke-width="1.6"/>
+
+                    <path
+                        d="M250 105V250L378 322
+                           M250 250L122 322
+                           M122 178L250 250L378 178
+                           M250 250V395"
+                        fill="none"
+                        stroke="#a7b1ba"
+                        stroke-opacity=".22"/>
+
+                    <path
+                        d="M250 142L344 196V304L250 358L156 304V196Z"
+                        fill="#171b20"
+                        stroke="#e89a62"
+                        stroke-opacity=".45"/>
+
+                    <text x="250" y="297"
+                          text-anchor="middle"
+                          font-family="Arial,sans-serif"
+                          font-size="130"
+                          font-weight="900"
+                          fill="url(#copper)">S</text>
+
+                </g>
+
+                <g fill="#242b31"
+                   stroke="#e89a62"
+                   stroke-opacity=".4">
+
+                    <rect x="217" y="6" width="66"
+                          height="66" rx="16"/>
+
+                    <rect x="392" y="102" width="66"
+                          height="66" rx="16"/>
+
+                    <rect x="392" y="332" width="66"
+                          height="66" rx="16"/>
+
+                    <rect x="42" y="332" width="66"
+                          height="66" rx="16"/>
+
+                    <rect x="42" y="102" width="66"
+                          height="66" rx="16"/>
+
+                </g>
+
+                <g fill="none"
+                   stroke="#f7cba1"
+                   stroke-width="2.2"
+                   stroke-linecap="round"
+                   stroke-linejoin="round">
+
+                    <rect x="239" y="20" width="22"
+                          height="37" rx="4"/>
+                    <path d="M246 50h8"/>
+
+                    <path d="M419 124l-10 11 10 11"/>
+                    <path d="M431 124l10 11-10 11"/>
+
+                    <rect x="407" y="350" width="36"
+                          height="26" rx="4"/>
+                    <path d="M407 358h36"/>
+
+                    <rect x="58" y="347" width="13"
+                          height="13" rx="2"/>
+
+                    <rect x="79" y="370" width="13"
+                          height="13" rx="2"/>
+
+                    <path d="M71 353h14v17M64 360v17h15"/>
+
+                    <path d="M58 137v-5a17 17 0 0134 0v5"/>
+                    <rect x="56" y="134" width="8"
+                          height="15" rx="3"/>
+                    <rect x="86" y="134" width="8"
+                          height="15" rx="3"/>
+
+                </g>
+
+            </svg>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="capabilities">
+
+    <div class="container capability-grid">
+
+        <div class="capability">MOBILE APPLICATIONS</div>
+        <div class="capability">CUSTOM SOFTWARE</div>
+        <div class="capability">WEB DEVELOPMENT</div>
+        <div class="capability">SYSTEMS INTEGRATION</div>
+        <div class="capability">IT CONSULTING</div>
+
+    </div>
+
+</div>
+
+<section id="about">
+
+    <div class="container about-grid">
+
+        <div>
+
+            <div class="eyebrow">About Our Organization</div>
+
+            <h2 class="section-title">
+                Connecting technology
+                <span class="gradient-text">
+                    with real needs.
+                </span>
+            </h2>
+
+            <p class="section-description">
+                STAKECOM TECHNOLOGIES is being presented as
+                a technology-focused organization with
+                interests in software development, digital
+                applications and information technology services.
+            </p>
+
+            <br>
+
+            <p class="section-description">
+                Our proposed approach emphasizes practical
+                digital solutions, thoughtful software design,
+                usability and connected information systems.
+            </p>
+
+            <br>
+
+            <p class="section-description">
+                The service descriptions on this website
+                are subject to confirmation by the organization
+                before its official launch.
+            </p>
+
+        </div>
+
+        <div class="company-panel">
+
+            <div class="eyebrow">Corporate Profile</div>
+
+            <h3>STAKECOM TECHNOLOGIES</h3>
+
+            <div class="info-row">
+                <span>Organization name</span>
+                <strong>STAKECOM TECHNOLOGIES</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Business focus</span>
+                <strong>Software &amp; Information Technology</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Corporate website domain</span>
+                <strong>stakecomtechnologies.online</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Proposed business email</span>
+                <strong>contact@stakecomtechnologies.online</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="services-header">
+
+            <div>
+
+                <div class="eyebrow">Technology Services</div>
+
+                <h2 class="section-title">
+                    Practical solutions.
+                    <span class="gradient-text">
+                        Digital possibilities.
+                    </span>
+                </h2>
+
+            </div>
+
+            <p class="section-description">
+                Five proposed technology service areas,
+                covering mobile software, digital experiences,
+                connected systems and technical support.
+            </p>
+
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+
+                <span class="service-number">01</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="6" y="2" width="12"
+                              height="20" rx="3"/>
+                        <path d="M10 18h4"/>
+                    </svg>
+                </div>
+
+                <h3>Mobile Application Development</h3>
+
+                <p>
+                    Mobile software design and development
+                    with attention to functionality, intuitive
+                    interfaces, accessibility and user experience.
+                </p>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">02</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 6l-6 6 6 6"/>
+                        <path d="M16 6l6 6-6 6"/>
+                        <path d="M14 3l-4 18"/>
+                    </svg>
+                </div>
+
+                <h3>Custom Software Development</h3>
+
+                <p>
+                    Software solutions designed around
+                    functional requirements, business processes
+                    and specific operational needs.
+                </p>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">03</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="2" y="3" width="20"
+                              height="18" rx="3"/>
+                        <path d="M2 8h20M6 5.5h1M10 5.5h1"/>
+                    </svg>
+                </div>
+
+                <h3>Website Development</h3>
+
+                <p>
+                    Responsive website development focused
+                    on clear communication, accessibility
+                    and effective digital experiences.
+                </p>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">04</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="2" y="2" width="8"
+                              height="8" rx="2"/>
+                        <rect x="14" y="14" width="8"
+                              height="8" rx="2"/>
+                        <path d="M10 6h8v8M6 10v8h8"/>
+                    </svg>
+                </div>
+
+                <h3>Systems Integration</h3>
+
+                <p>
+                    Connecting software components and
+                    information systems to support coordinated
+                    operations, interoperability and digital workflows.
+                </p>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">05</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 14v-3a9 9 0 0118 0v3"/>
+                        <rect x="2" y="12" width="5"
+                              height="7" rx="2"/>
+                        <rect x="17" y="12" width="5"
+                              height="7" rx="2"/>
+                        <path d="M19 19q0 3-7 3"/>
+                    </svg>
+                </div>
+
+                <h3>IT Consulting &amp; Support</h3>
+
+                <p>
+                    Technical guidance and assistance for
+                    software requirements, technology challenges,
+                    troubleshooting and system improvements.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="approach">
+
+    <div class="container">
+
+        <div class="eyebrow">Development Philosophy</div>
+
+        <h2 class="section-title">
+            From concept to
+            <span class="gradient-text">
+                practical solutions.
+            </span>
+        </h2>
+
+        <p class="section-description">
+            A proposed development approach centered on
+            understanding requirements, thoughtful design,
+            implementation and continuous improvement.
+        </p>
+
+        <div class="approach-grid">
+
+            <article class="approach-card">
+
+                <div class="approach-number">01.</div>
+                <h3>Understand</h3>
+
+                <p>
+                    Identify requirements, intended users
+                    and the technology problem to be addressed.
+                </p>
+
+            </article>
+
+            <article class="approach-card">
+
+                <div class="approach-number">02.</div>
+                <h3>Design</h3>
+
+                <p>
+                    Consider suitable architecture, functionality
+                    and accessible user experiences.
+                </p>
+
+            </article>
+
+            <article class="approach-card">
+
+                <div class="approach-number">03.</div>
+                <h3>Develop</h3>
+
+                <p>
+                    Implement software and digital systems
+                    with attention to functionality and quality.
+                </p>
+
+            </article>
+
+            <article class="approach-card">
+
+                <div class="approach-number">04.</div>
+                <h3>Improve</h3>
+
+                <p>
+                    Evaluate performance, address issues
+                    and identify opportunities for refinement.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="principles" id="principles">
+
+    <div class="container">
+
+        <div class="eyebrow">Guiding Principles</div>
+
+        <h2 class="section-title">
+            Technology with
+            <span class="gradient-text">
+                responsibility.
+            </span>
+        </h2>
+
+        <div class="principles-grid">
+
+            <article class="principle">
+
+                <span class="principle-symbol"
+                      aria-hidden="true">&#9671;</span>
+
+                <h3>Quality &amp; Usability</h3>
+
+                <p>
+                    Recognizing the importance of intuitive,
+                    practical and accessible digital experiences.
+                </p>
+
+            </article>
+
+            <article class="principle">
+
+                <span class="principle-symbol"
+                      aria-hidden="true">&#9678;</span>
+
+                <h3>Privacy &amp; Transparency</h3>
+
+                <p>
+                    Emphasizing clear information and
+                    responsible handling of personal data.
+                </p>
+
+            </article>
+
+            <article class="principle">
+
+                <span class="principle-symbol"
+                      aria-hidden="true">&#10022;</span>
+
+                <h3>Continuous Improvement</h3>
+
+                <p>
+                    Supporting learning, software refinement
+                    and adaptation to evolving technology needs.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <div class="container contact-grid">
+
+        <div>
+
+            <div class="eyebrow">Business Communications</div>
+
+            <h2 class="section-title">
+                Building the next
+                <span class="gradient-text">
+                    digital possibility.
+                </span>
+            </h2>
+
+            <p class="section-description">
+                Business contact arrangements are being
+                prepared for software development enquiries,
+                technology discussions and support requests.
+            </p>
+
+            <div class="actions">
+
+                <a class="button button-outline"
+                   href="privacy-policy.html">
+                    View Privacy Policy
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="contact-card">
+
+            <div class="eyebrow">Contact Information</div>
+
+            <h3>STAKECOM TECHNOLOGIES</h3>
+
+            <div class="contact-label">
+                Proposed business email
+            </div>
+
+            <span class="contact-email">
+                contact@stakecomtechnologies.online
+            </span>
+
+            <p class="contact-note">
+                Business email activation and functionality
+                testing are pending confirmation.
+                Contact arrangements will be updated when verified.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <a class="brand" href="#home">
+
+                    <div class="logo" aria-hidden="true">S</div>
+
+                    <div>
+                        <div class="brand-name">STAKECOM</div>
+                        <div class="brand-sub">TECHNOLOGIES</div>
+                    </div>
+
+                </a>
+
+                <p style="margin-top:20px;max-width:370px;">
+                    Mobile applications, software development,
+                    digital experiences, connected systems
+                    and information technology.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Company</h4>
+
+                <div class="footer-links">
+
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Technology Services</a>
+                    <a href="#approach">Our Approach</a>
+                    <a href="#principles">Guiding Principles</a>
+
+                </div>
+
+            </div>
+
+            <div>
+
+                <h4>Information</h4>
+
+                <div class="footer-links">
+
+                    <a href="privacy-policy.html">
+                        Privacy Policy
+                    </a>
+
+                    <a href="#contact">
+                        Contact Information
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <span>
+                &copy; <span id="year">2026</span>
+                STAKECOM TECHNOLOGIES. All rights reserved.
+            </span>
+
+            <span>
+                Technology &middot; Software &middot; Innovation
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+const navigation = document.getElementById("navigation");
+const menuButton = document.querySelector(".menu-toggle");
+
+function closeMenu() {
+
+    navigation.classList.remove("open");
+    menuButton.setAttribute("aria-expanded","false");
+
+}
+
+function toggleMenu() {
+
+    const isOpen = navigation.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded",String(isOpen));
+
+}
+
+navigation.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click",closeMenu);
+
+});
+
+document.addEventListener("keydown",event => {
+
+    if (event.key === "Escape") {
+        closeMenu();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
